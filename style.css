@@ -42,3 +42,5 @@ h1{font-size:30px;margin:.6em 0 .3em}h2{font-size:22px;margin:1.6em 0 .4em}h3{fo
 .foot{border-top:1px solid var(--line);padding-top:8px;padding-bottom:30px;margin-top:10px}
 .fl a{display:inline-block;padding:10px 12px 10px 0;min-height:44px}
 @media(min-width:700px){.cards{grid-template-columns:1fr 1fr}h1{font-size:36px}.btn{max-width:520px}.stack .btn,.bio~.stack .btn{margin-left:auto;margin-right:auto}}
+.routine .btn{margin:8px 0}
+.sub{font-size:14px;color:var(--mut);margin:12px 0 0}
